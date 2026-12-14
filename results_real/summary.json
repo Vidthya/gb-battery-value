@@ -1,0 +1,65 @@
+{
+  "train_days": 503,
+  "test_days": 216,
+  "test_period": [
+    "2025-05-25",
+    "2025-12-31"
+  ],
+  "forecast_error": {
+    "gradient_boosting": {
+      "mae_gbp_per_mwh": 14.911764307030763,
+      "rmse_gbp_per_mwh": 23.445681339045347
+    },
+    "same_as_last_week": {
+      "mae_gbp_per_mwh": 25.748354968000502,
+      "rmse_gbp_per_mwh": 36.90721504540712
+    },
+    "same_as_yesterday": {
+      "mae_gbp_per_mwh": 20.457189679260615,
+      "rmse_gbp_per_mwh": 30.931288096162962
+    }
+  },
+  "battery_gbp_per_day": {
+    "perfect_foresight": 0.44343434831426976,
+    "gradient_boosting": 0.25197807006394124,
+    "same_as_last_week": 0.16972493611710407,
+    "same_as_yesterday": 0.17474291786113416,
+    "fixed_rule": 0.04612435224259124
+  },
+  "battery_gbp_per_year_if_typical": {
+    "perfect_foresight": 161.85353713470846,
+    "gradient_boosting": 91.97199557333855,
+    "same_as_last_week": 61.94960168274299,
+    "same_as_yesterday": 63.78116501931397,
+    "fixed_rule": 16.835388568545802
+  },
+  "share_of_perfect_foresight": {
+    "perfect_foresight": 1.0,
+    "gradient_boosting": 0.568242110747271,
+    "same_as_last_week": 0.38275099067611473,
+    "same_as_yesterday": 0.3940671680608981,
+    "fixed_rule": 0.10401619183974918
+  },
+  "gbm_minus_last_week_gbp_per_day": {
+    "mean": 0.08225313394683721,
+    "ci95": [
+      0.05866165124882595,
+      0.10584461664484848
+    ]
+  },
+  "gbm_minus_yesterday_gbp_per_day": {
+    "mean": 0.07723515220280708,
+    "ci95": [
+      0.05651285076080341,
+      0.09795745364481075
+    ]
+  },
+  "source": "elexon",
+  "battery": {
+    "capacity_kwh": 10.0,
+    "power_kw": 5.0,
+    "round_trip_efficiency": 0.9,
+    "start_soc": 0.5,
+    "degradation_gbp_per_kwh": 0.01
+  }
+}
